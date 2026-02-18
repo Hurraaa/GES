@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arizalar - GES Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-logo">
+                <svg viewBox="0 0 40 40" fill="none" width="32" height="32"><circle cx="20" cy="20" r="18" fill="#F59E0B"/><circle cx="20" cy="20" r="8" fill="#FCD34D"/></svg>
+                <span>GES Platform</span>
+            </div>
+            <button class="sidebar-close" id="sidebarClose">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+        </div>
+        <nav class="sidebar-nav">
+            <div class="nav-section">
+                <span class="nav-section-title">Ana Menu</span>
+                <a href="dashboard.html" class="sidebar-link">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="2" y="2" width="7" height="7" rx="1.5" fill="currentColor"/><rect x="11" y="2" width="7" height="7" rx="1.5" fill="currentColor" opacity="0.5"/><rect x="2" y="11" width="7" height="7" rx="1.5" fill="currentColor" opacity="0.5"/><rect x="11" y="11" width="7" height="7" rx="1.5" fill="currentColor" opacity="0.3"/></svg>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="sidebar-link">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="10" r="3" fill="currentColor"/></svg>
+                    <span>Santraller</span>
+                    <span class="nav-badge">12</span>
+                </a>
+                <a href="arizalar.html" class="sidebar-link active">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M11 2L3 12h7l-1 6 8-10h-7l1-6z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Arizalar</span>
+                    <span class="nav-badge red">5</span>
+                </a>
+                <a href="bakim.html" class="sidebar-link">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="3" y="4" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M13 2v4M7 2v4M3 9h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    <span>Bakim</span>
+                    <span class="nav-badge orange">3</span>
+                </a>
+            </div>
+            <div class="nav-section">
+                <span class="nav-section-title">Yonetim</span>
+                <a href="#" class="sidebar-link"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M13 17v-1.5a3 3 0 00-3-3H6a3 3 0 00-3 3V17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="6" r="3" stroke="currentColor" stroke-width="1.5"/></svg><span>Ekip</span></a>
+                <a href="#" class="sidebar-link"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 15l4-4 3 3 4-4 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Raporlar</span></a>
+            </div>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="sidebar-user">
+                <div class="user-avatar">AY</div>
+                <div class="user-info"><span class="user-name">Ahmet Yilmaz</span><span class="user-role">Yonetici</span></div>
+            </div>
+        </div>
+    </aside>
+
+    <div class="main-wrapper">
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="menu-toggle" id="menuToggle">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </button>
+                <div class="breadcrumb">
+                    <span>Ana Sayfa</span>
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M5 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    <span class="active">Arizalar</span>
+                </div>
+            </div>
+            <div class="topbar-right">
+                <button class="topbar-btn" id="notifBtn">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M15 7a5 5 0 00-10 0c0 5-2 7-2 7h14s-2-2-2-7z" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 17a1.5 1.5 0 003 0" stroke="currentColor" stroke-width="1.5"/></svg>
+                    <span class="notif-dot"></span>
+                </button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="page-header">
+                <div>
+                    <h1 class="page-title">Ariza Yonetimi</h1>
+                    <p class="page-subtitle">Tum arizalari takip edin ve yonetin</p>
+                </div>
+                <div class="page-actions">
+                    <div class="filter-group">
+                        <button class="chip active">Tumu (12)</button>
+                        <button class="chip">Acik (5)</button>
+                        <button class="chip">Islemde (4)</button>
+                        <button class="chip">Cozuldu (3)</button>
+                    </div>
+                    <button class="btn-action primary" id="newFaultBtn">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        Yeni Ariza
+                    </button>
+                </div>
+            </div>
+
+            <!-- Fault Stats -->
+            <div class="stats-row" style="margin-bottom:24px;">
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <div class="stat-icon red">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M11 2L3 12h7l-1 6 8-10h-7l1-6z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                    </div>
+                    <div class="stat-value">5</div>
+                    <div class="stat-label">Acik Ariza</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <div class="stat-icon blue">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M10 6v4l2.5 2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                        </div>
+                    </div>
+                    <div class="stat-value">4</div>
+                    <div class="stat-label">Islemde</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <div class="stat-icon green">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                    </div>
+                    <div class="stat-value">3</div>
+                    <div class="stat-label">Bu Ay Cozulen</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <div class="stat-icon orange">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M10 7v3M10 13h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
+                    </div>
+                    <div class="stat-value">2.4 gun</div>
+                    <div class="stat-label">Ort. Cozum Suresi</div>
+                </div>
+            </div>
+
+            <!-- Fault List -->
+            <div class="card">
+                <div class="card-header">
+                    <h3>Ariza Listesi</h3>
+                    <div class="card-actions">
+                        <div class="topbar-search small">
+                            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="6" cy="6" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M10 10l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                            <input type="text" placeholder="Ariza ara...">
+                        </div>
+                    </div>
+                </div>
+                <div class="card-body no-padding">
+                    <div class="table-container">
+                        <table class="data-table full">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Ariza</th>
+                                    <th>Santral</th>
+                                    <th>Oncelik</th>
+                                    <th>Atanan</th>
+                                    <th>Tarih</th>
+                                    <th>Durum</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><span style="color:var(--gray-400);font-size:0.8rem">#ARZ-001</span></td>
+                                    <td>
+                                        <div class="cell-main">Inverter Hatasi</div>
+                                        <div class="cell-sub">INV-03 cikis yok, AC tarafi problem</div>
+                                    </td>
+                                    <td>Konya GES-1</td>
+                                    <td><span class="priority high">Yuksek</span></td>
+                                    <td>
+                                        <div style="display:flex;align-items:center;gap:6px">
+                                            <div style="width:24px;height:24px;border-radius:50%;background:#3B82F6;color:#fff;display:flex;align-items:center;justify-content:center;font-size:0.6rem;font-weight:700">MK</div>
+                                            <span style="font-size:0.8rem">Mehmet K.</span>
+                                        </div>
+                                    </td>
+                                    <td><span style="font-size:0.8rem;color:var(--gray-500)">18 Sub 2026</span></td>
+                                    <td><span class="status-badge open">Acik</span></td>
+                                    <td><button class="btn-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="3" r="1.5" fill="currentColor"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><circle cx="8" cy="13" r="1.5" fill="currentColor"/></svg></button></td>
+                                </tr>
+                                <tr>
+                                    <td><span style="color:var(--gray-400);font-size:0.8rem">#ARZ-002</span></td>
+                                    <td>
+                                        <div class="cell-main">Dizi Uretim Dususu</div>
+                                        <div class="cell-sub">String 4-5 normalin %40 altinda</div>
+                                    </td>
+                                    <td>Ankara GES-2</td>
+                                    <td><span class="priority medium">Orta</span></td>
+                                    <td>
+                                        <div style="display:flex;align-items:center;gap:6px">
+                                            <div style="width:24px;height:24px;border-radius:50%;background:#10B981;color:#fff;display:flex;align-items:center;justify-content:center;font-size:0.6rem;font-weight:700">AR</div>
+                                            <span style="font-size:0.8rem">Ali R.</span>
+                                        </div>
+                                    </td>
+                                    <td><span style="font-size:0.8rem;color:var(--gray-500)">17 Sub 2026</span></td>
+                                    <td><span class="status-badge progress">Islemde</span></td>
+                                    <td><button class="btn-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="3" r="1.5" fill="currentColor"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><circle cx="8" cy="13" r="1.5" fill="currentColor"/></svg></button></td>
+                                </tr>
+                                <tr>
+                                    <td><span style="color:var(--gray-400);font-size:0.8rem">#ARZ-003</span></td>
+                                    <td>
+                                        <div class="cell-main">Iletisim Kopuklugu</div>
+                                        <div class="cell-sub">SCADA veri alamiyor, modem kontrol</div>
+                                    </td>
+                                    <td>Antalya GES-3</td>
+                                    <td><span class="priority high">Yuksek</span></td>
+                                    <td>
+                                        <div style="display:flex;align-items:center;gap:6px">
+                                            <div style="width:24px;height:24px;border-radius:50%;background:#8B5CF6;color:#fff;display:flex;align-items:center;justify-content:center;font-size:0.6rem;font-weight:700">ZA</div>
+                                            <span style="font-size:0.8rem">Zeynep A.</span>
+                                        </div>
+                                    </td>
+                                    <td><span style="font-size:0.8rem;color:var(--gray-500)">17 Sub 2026</span></td>
+                                    <td><span class="status-badge open">Acik</span></td>
+                                    <td><button class="btn-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="3" r="1.5" fill="currentColor"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><circle cx="8" cy="13" r="1.5" fill="currentColor"/></svg></button></td>
+                                </tr>
+                                <tr>
+                                    <td><span style="color:var(--gray-400);font-size:0.8rem">#ARZ-004</span></td>
+                                    <td>
+                                        <div class="cell-main">Panel Kirlilik</div>
+                                        <div class="cell-sub">Toz birikimi, verimlilik %8 dusuk</div>
+                                    </td>
+                                    <td>Izmir GES-1</td>
+                                    <td><span class="priority low">Dusuk</span></td>
+                                    <td>
+                                        <div style="display:flex;align-items:center;gap:6px">
+                                            <div style="width:24px;height:24px;border-radius:50%;background:#F59E0B;color:#fff;display:flex;align-items:center;justify-content:center;font-size:0.6rem;font-weight:700">ED</div>
+                                            <span style="font-size:0.8rem">Emre D.</span>
+                                        </div>
+                                    </td>
+                                    <td><span style="font-size:0.8rem;color:var(--gray-500)">16 Sub 2026</span></td>
+                                    <td><span class="status-badge progress">Islemde</span></td>
+                                    <td><button class="btn-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="3" r="1.5" fill="currentColor"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><circle cx="8" cy="13" r="1.5" fill="currentColor"/></svg></button></td>
+                                </tr>
+                                <tr>
+                                    <td><span style="color:var(--gray-400);font-size:0.8rem">#ARZ-005</span></td>
+                                    <td>
+                                        <div class="cell-main">Topraklama Arizi</div>
+                                        <div class="cell-sub">Kacak akim tespiti, guvenlik riski</div>
+                                    </td>
+                                    <td>Bursa GES-2</td>
+                                    <td><span class="priority medium">Orta</span></td>
+                                    <td>
+                                        <div style="display:flex;align-items:center;gap:6px">
+                                            <div style="width:24px;height:24px;border-radius:50%;background:#EF4444;color:#fff;display:flex;align-items:center;justify-content:center;font-size:0.6rem;font-weight:700">HT</div>
+                                            <span style="font-size:0.8rem">Hasan T.</span>
+                                        </div>
+                                    </td>
+                                    <td><span style="font-size:0.8rem;color:var(--gray-500)">15 Sub 2026</span></td>
+                                    <td><span class="status-badge open">Acik</span></td>
+                                    <td><button class="btn-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="3" r="1.5" fill="currentColor"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><circle cx="8" cy="13" r="1.5" fill="currentColor"/></svg></button></td>
+                                </tr>
+                                <tr>
+                                    <td><span style="color:var(--gray-400);font-size:0.8rem">#ARZ-006</span></td>
+                                    <td>
+                                        <div class="cell-main">Sicaklik Uyarisi</div>
+                                        <div class="cell-sub">Inverter 2 asiri sicaklik</div>
+                                    </td>
+                                    <td>Konya GES-1</td>
+                                    <td><span class="priority medium">Orta</span></td>
+                                    <td>
+                                        <div style="display:flex;align-items:center;gap:6px">
+                                            <div style="width:24px;height:24px;border-radius:50%;background:#3B82F6;color:#fff;display:flex;align-items:center;justify-content:center;font-size:0.6rem;font-weight:700">MK</div>
+                                            <span style="font-size:0.8rem">Mehmet K.</span>
+                                        </div>
+                                    </td>
+                                    <td><span style="font-size:0.8rem;color:var(--gray-500)">14 Sub 2026</span></td>
+                                    <td><span class="status-badge progress">Islemde</span></td>
+                                    <td><button class="btn-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="3" r="1.5" fill="currentColor"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><circle cx="8" cy="13" r="1.5" fill="currentColor"/></svg></button></td>
+                                </tr>
+                                <tr>
+                                    <td><span style="color:var(--gray-400);font-size:0.8rem">#ARZ-007</span></td>
+                                    <td>
+                                        <div class="cell-main">MC4 Konnektor Erimesi</div>
+                                        <div class="cell-sub">String 8 DC konnektor hasari</div>
+                                    </td>
+                                    <td>Ankara GES-2</td>
+                                    <td><span class="priority high">Yuksek</span></td>
+                                    <td>
+                                        <div style="display:flex;align-items:center;gap:6px">
+                                            <div style="width:24px;height:24px;border-radius:50%;background:#10B981;color:#fff;display:flex;align-items:center;justify-content:center;font-size:0.6rem;font-weight:700">AR</div>
+                                            <span style="font-size:0.8rem">Ali R.</span>
+                                        </div>
+                                    </td>
+                                    <td><span style="font-size:0.8rem;color:var(--gray-500)">13 Sub 2026</span></td>
+                                    <td><span class="status-badge resolved">Cozuldu</span></td>
+                                    <td><button class="btn-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="3" r="1.5" fill="currentColor"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><circle cx="8" cy="13" r="1.5" fill="currentColor"/></svg></button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

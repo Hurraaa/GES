@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - GES Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-logo">
+                <svg viewBox="0 0 40 40" fill="none" width="32" height="32"><circle cx="20" cy="20" r="18" fill="#F59E0B"/><circle cx="20" cy="20" r="8" fill="#FCD34D"/></svg>
+                <span>GES Platform</span>
+            </div>
+            <button class="sidebar-close" id="sidebarClose">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+        </div>
+
+        <nav class="sidebar-nav">
+            <div class="nav-section">
+                <span class="nav-section-title">Ana Menu</span>
+                <a href="dashboard.html" class="sidebar-link active">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="2" y="2" width="7" height="7" rx="1.5" fill="currentColor"/><rect x="11" y="2" width="7" height="7" rx="1.5" fill="currentColor" opacity="0.5"/><rect x="2" y="11" width="7" height="7" rx="1.5" fill="currentColor" opacity="0.5"/><rect x="11" y="11" width="7" height="7" rx="1.5" fill="currentColor" opacity="0.3"/></svg>
+                    <span>Dashboard</span>
+                </a>
+                <a href="santraller.html" class="sidebar-link">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="10" r="3" fill="currentColor"/><line x1="10" y1="1" x2="10" y2="5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="10" y1="15" x2="10" y2="19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="10" x2="5" y2="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="15" y1="10" x2="19" y2="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    <span>Santraller</span>
+                    <span class="nav-badge">12</span>
+                </a>
+                <a href="arizalar.html" class="sidebar-link">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M11 2L3 12h7l-1 6 8-10h-7l1-6z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Arizalar</span>
+                    <span class="nav-badge red">5</span>
+                </a>
+                <a href="bakim.html" class="sidebar-link">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="3" y="4" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M13 2v4M7 2v4M3 9h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    <span>Bakim</span>
+                    <span class="nav-badge orange">3</span>
+                </a>
+            </div>
+
+            <div class="nav-section">
+                <span class="nav-section-title">Yonetim</span>
+                <a href="#" class="sidebar-link">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M13 17v-1.5a3 3 0 00-3-3H6a3 3 0 00-3 3V17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="6" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M17 17v-1.5a3 3 0 00-2.25-2.9M13 3.1a3 3 0 010 5.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    <span>Ekip</span>
+                </a>
+                <a href="#" class="sidebar-link">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 15l4-4 3 3 4-4 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 12V4H5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Raporlar</span>
+                </a>
+                <a href="#" class="sidebar-link">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M12 2H6a2 2 0 00-2 2v12a2 2 0 002 2h8a2 2 0 002-2V6l-4-4z" stroke="currentColor" stroke-width="1.5"/><path d="M12 2v4h4M10 10H7M10 13H7M8 7H7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    <span>Dokumanlar</span>
+                </a>
+                <a href="#" class="sidebar-link">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M16 4H4a2 2 0 00-2 2v8a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2z" stroke="currentColor" stroke-width="1.5"/><path d="M12 4V3a1 1 0 00-1-1H9a1 1 0 00-1 1v1" stroke="currentColor" stroke-width="1.5"/><path d="M2 9h16" stroke="currentColor" stroke-width="1.5"/></svg>
+                    <span>Stok & Envanter</span>
+                </a>
+            </div>
+
+            <div class="nav-section">
+                <span class="nav-section-title">Sistem</span>
+                <a href="#" class="sidebar-link">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M17.4 12.6a1.2 1.2 0 00.2 1.3l.04.04a1.44 1.44 0 11-2.04 2.04l-.04-.04a1.2 1.2 0 00-1.3-.2 1.2 1.2 0 00-.72 1.1v.12a1.44 1.44 0 01-2.88 0v-.06a1.2 1.2 0 00-.78-1.1 1.2 1.2 0 00-1.3.2l-.04.04a1.44 1.44 0 11-2.04-2.04l.04-.04a1.2 1.2 0 00.2-1.3 1.2 1.2 0 00-1.1-.72h-.12a1.44 1.44 0 010-2.88h.06a1.2 1.2 0 001.1-.78 1.2 1.2 0 00-.2-1.3l-.04-.04a1.44 1.44 0 112.04-2.04l.04.04a1.2 1.2 0 001.3.2h.06a1.2 1.2 0 00.72-1.1v-.12a1.44 1.44 0 012.88 0v.06a1.2 1.2 0 00.72 1.1 1.2 1.2 0 001.3-.2l.04-.04a1.44 1.44 0 112.04 2.04l-.04.04a1.2 1.2 0 00-.2 1.3v.06a1.2 1.2 0 001.1.72h.12a1.44 1.44 0 010 2.88h-.06a1.2 1.2 0 00-1.1.72z" stroke="currentColor" stroke-width="1.5"/></svg>
+                    <span>Ayarlar</span>
+                </a>
+            </div>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="sidebar-user">
+                <div class="user-avatar">AY</div>
+                <div class="user-info">
+                    <span class="user-name">Ahmet Yilmaz</span>
+                    <span class="user-role">Yonetici</span>
+                </div>
+                <button class="user-menu-btn">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-wrapper">
+        <!-- Top Bar -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="menu-toggle" id="menuToggle">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </button>
+                <div class="breadcrumb">
+                    <span>Ana Sayfa</span>
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M5 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    <span class="active">Dashboard</span>
+                </div>
+            </div>
+            <div class="topbar-right">
+                <div class="topbar-search">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="M12.5 12.5L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    <input type="text" placeholder="Santral, ariza veya gorev ara...">
+                </div>
+                <button class="topbar-btn" id="notifBtn">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M15 7a5 5 0 00-10 0c0 5-2 7-2 7h14s-2-2-2-7z" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 17a1.5 1.5 0 003 0" stroke="currentColor" stroke-width="1.5"/></svg>
+                    <span class="notif-dot"></span>
+                </button>
+                <button class="topbar-btn">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="1.5" fill="currentColor"/><circle cx="10" cy="4.5" r="1.5" fill="currentColor"/><circle cx="10" cy="15.5" r="1.5" fill="currentColor"/></svg>
+                </button>
+            </div>
+        </header>
+
+        <!-- Dashboard Content -->
+        <main class="main-content">
+            <!-- Page Header -->
+            <div class="page-header">
+                <div>
+                    <h1 class="page-title">Dashboard</h1>
+                    <p class="page-subtitle">Portfoyunuze genel bakis</p>
+                </div>
+                <div class="page-actions">
+                    <div class="date-filter">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="3" width="12" height="12" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M11 1.5v3M5 1.5v3M2 7h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                        <span>Bugun</span>
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4 5.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <button class="btn-action primary">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        Rapor Olustur
+                    </button>
+                </div>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-row">
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <div class="stat-icon green">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 17l4-4 3 3 4-4 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <span class="stat-trend up">+12.5%</span>
+                    </div>
+                    <div class="stat-value">1,245</div>
+                    <div class="stat-label">Toplam Uretim (MWh)</div>
+                    <div class="stat-bar"><div class="stat-bar-fill green" style="width:78%"></div></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <div class="stat-icon red">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M11 2L3 12h7l-1 6 8-10h-7l1-6z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <span class="stat-trend down">-25%</span>
+                    </div>
+                    <div class="stat-value">5</div>
+                    <div class="stat-label">Aktif Ariza</div>
+                    <div class="stat-bar"><div class="stat-bar-fill red" style="width:15%"></div></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <div class="stat-icon blue">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M10 6v4l2.5 2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                        </div>
+                        <span class="stat-trend up">+2.1%</span>
+                    </div>
+                    <div class="stat-value">87.3%</div>
+                    <div class="stat-label">PR Orani</div>
+                    <div class="stat-bar"><div class="stat-bar-fill blue" style="width:87%"></div></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <div class="stat-icon orange">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="10" r="3" fill="currentColor"/></svg>
+                        </div>
+                        <span class="stat-trend neutral">0%</span>
+                    </div>
+                    <div class="stat-value">12</div>
+                    <div class="stat-label">Aktif Santral</div>
+                    <div class="stat-bar"><div class="stat-bar-fill orange" style="width:100%"></div></div>
+                </div>
+            </div>
+
+            <!-- Charts Row -->
+            <div class="grid-2">
+                <!-- Production Chart -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Gunluk Uretim</h3>
+                        <div class="card-actions">
+                            <button class="chip active">Haftalik</button>
+                            <button class="chip">Aylik</button>
+                            <button class="chip">Yillik</button>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="chart-area">
+                            <div class="chart-y-axis">
+                                <span>500</span><span>400</span><span>300</span><span>200</span><span>100</span><span>0</span>
+                            </div>
+                            <div class="chart-content">
+                                <div class="chart-bars-dashboard">
+                                    <div class="bar-group">
+                                        <div class="bar" style="--h:60%"><div class="bar-tooltip">320 kWh</div></div>
+                                        <span>Pzt</span>
+                                    </div>
+                                    <div class="bar-group">
+                                        <div class="bar" style="--h:80%"><div class="bar-tooltip">425 kWh</div></div>
+                                        <span>Sal</span>
+                                    </div>
+                                    <div class="bar-group">
+                                        <div class="bar" style="--h:45%"><div class="bar-tooltip">238 kWh</div></div>
+                                        <span>Car</span>
+                                    </div>
+                                    <div class="bar-group">
+                                        <div class="bar" style="--h:90%"><div class="bar-tooltip">478 kWh</div></div>
+                                        <span>Per</span>
+                                    </div>
+                                    <div class="bar-group">
+                                        <div class="bar" style="--h:70%"><div class="bar-tooltip">372 kWh</div></div>
+                                        <span>Cum</span>
+                                    </div>
+                                    <div class="bar-group">
+                                        <div class="bar" style="--h:55%"><div class="bar-tooltip">292 kWh</div></div>
+                                        <span>Cmt</span>
+                                    </div>
+                                    <div class="bar-group">
+                                        <div class="bar highlight" style="--h:85%"><div class="bar-tooltip">452 kWh</div></div>
+                                        <span>Paz</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Santral Distribution -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Santral Durumlari</h3>
+                        <button class="card-more">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="3" r="1.5" fill="currentColor"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><circle cx="8" cy="13" r="1.5" fill="currentColor"/></svg>
+                        </button>
+                    </div>
+                    <div class="card-body">
+                        <div class="donut-chart-wrapper">
+                            <div class="donut-chart">
+                                <svg viewBox="0 0 120 120">
+                                    <circle cx="60" cy="60" r="50" fill="none" stroke="#E5E7EB" stroke-width="12"/>
+                                    <circle cx="60" cy="60" r="50" fill="none" stroke="#10B981" stroke-width="12" stroke-dasharray="220 94" stroke-dashoffset="0" stroke-linecap="round" class="donut-segment"/>
+                                    <circle cx="60" cy="60" r="50" fill="none" stroke="#F59E0B" stroke-width="12" stroke-dasharray="47 267" stroke-dashoffset="-220" stroke-linecap="round" class="donut-segment"/>
+                                    <circle cx="60" cy="60" r="50" fill="none" stroke="#EF4444" stroke-width="12" stroke-dasharray="47 267" stroke-dashoffset="-267" stroke-linecap="round" class="donut-segment"/>
+                                </svg>
+                                <div class="donut-center">
+                                    <span class="donut-value">12</span>
+                                    <span class="donut-label">Santral</span>
+                                </div>
+                            </div>
+                            <div class="donut-legend">
+                                <div class="legend-item">
+                                    <span class="legend-dot" style="background:#10B981"></span>
+                                    <span class="legend-label">Aktif</span>
+                                    <span class="legend-value">9</span>
+                                </div>
+                                <div class="legend-item">
+                                    <span class="legend-dot" style="background:#F59E0B"></span>
+                                    <span class="legend-label">Uyari</span>
+                                    <span class="legend-value">2</span>
+                                </div>
+                                <div class="legend-item">
+                                    <span class="legend-dot" style="background:#EF4444"></span>
+                                    <span class="legend-label">Ariza</span>
+                                    <span class="legend-value">1</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Grid -->
+            <div class="grid-2">
+                <!-- Recent Faults -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Son Arizalar</h3>
+                        <a href="arizalar.html" class="card-link">Tumunu Gor</a>
+                    </div>
+                    <div class="card-body no-padding">
+                        <div class="table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Ariza</th>
+                                        <th>Santral</th>
+                                        <th>Oncelik</th>
+                                        <th>Durum</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <div class="cell-main">Inverter Hatasi</div>
+                                            <div class="cell-sub">INV-03 cikis yok</div>
+                                        </td>
+                                        <td>Konya GES-1</td>
+                                        <td><span class="priority high">Yuksek</span></td>
+                                        <td><span class="status-badge open">Acik</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="cell-main">Dizi Uretim Dususu</div>
+                                            <div class="cell-sub">String 4-5 %40 dusuk</div>
+                                        </td>
+                                        <td>Ankara GES-2</td>
+                                        <td><span class="priority medium">Orta</span></td>
+                                        <td><span class="status-badge progress">Islemde</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="cell-main">Iletisim Kopuklugu</div>
+                                            <div class="cell-sub">SCADA veri gelmiyor</div>
+                                        </td>
+                                        <td>Antalya GES-3</td>
+                                        <td><span class="priority high">Yuksek</span></td>
+                                        <td><span class="status-badge open">Acik</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="cell-main">Panel Kirlilik</div>
+                                            <div class="cell-sub">Verimlilik %8 dusuk</div>
+                                        </td>
+                                        <td>Izmir GES-1</td>
+                                        <td><span class="priority low">Dusuk</span></td>
+                                        <td><span class="status-badge progress">Islemde</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="cell-main">Topraklama Arizi</div>
+                                            <div class="cell-sub">Kacak akim tespiti</div>
+                                        </td>
+                                        <td>Bursa GES-2</td>
+                                        <td><span class="priority medium">Orta</span></td>
+                                        <td><span class="status-badge open">Acik</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Upcoming Maintenance -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Yaklasan Bakimlar</h3>
+                        <a href="bakim.html" class="card-link">Tumunu Gor</a>
+                    </div>
+                    <div class="card-body">
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot orange"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-header">
+                                        <span class="timeline-title">Panel Temizligi</span>
+                                        <span class="timeline-badge urgent">Bugun</span>
+                                    </div>
+                                    <p class="timeline-desc">Konya GES-1 - 1,200 panel</p>
+                                    <div class="timeline-meta">
+                                        <span><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M7 4.5v2.5l2 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg> 09:00</span>
+                                        <span><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="5" r="2.5" stroke="currentColor" stroke-width="1.2"/><path d="M2.5 12.5v-.5a4.5 4.5 0 019 0v.5" stroke="currentColor" stroke-width="1.2"/></svg> Mehmet K.</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot blue"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-header">
+                                        <span class="timeline-title">Inverter Bakim</span>
+                                        <span class="timeline-badge soon">Yarin</span>
+                                    </div>
+                                    <p class="timeline-desc">Ankara GES-2 - 4 inverter</p>
+                                    <div class="timeline-meta">
+                                        <span><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M7 4.5v2.5l2 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg> 10:00</span>
+                                        <span><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="5" r="2.5" stroke="currentColor" stroke-width="1.2"/><path d="M2.5 12.5v-.5a4.5 4.5 0 019 0v.5" stroke="currentColor" stroke-width="1.2"/></svg> Ali R.</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot green"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-header">
+                                        <span class="timeline-title">Termal Kamera Tarama</span>
+                                        <span class="timeline-badge normal">19 Sub</span>
+                                    </div>
+                                    <p class="timeline-desc">Izmir GES-1 - Tum sahalar</p>
+                                    <div class="timeline-meta">
+                                        <span><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M7 4.5v2.5l2 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg> 08:30</span>
+                                        <span><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="5" r="2.5" stroke="currentColor" stroke-width="1.2"/><path d="M2.5 12.5v-.5a4.5 4.5 0 019 0v.5" stroke="currentColor" stroke-width="1.2"/></svg> Zeynep A.</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot purple"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-header">
+                                        <span class="timeline-title">Kablo Kontrol</span>
+                                        <span class="timeline-badge normal">21 Sub</span>
+                                    </div>
+                                    <p class="timeline-desc">Bursa GES-2 - DC kablolar</p>
+                                    <div class="timeline-meta">
+                                        <span><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M7 4.5v2.5l2 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg> 11:00</span>
+                                        <span><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="5" r="2.5" stroke="currentColor" stroke-width="1.2"/><path d="M2.5 12.5v-.5a4.5 4.5 0 019 0v.5" stroke="currentColor" stroke-width="1.2"/></svg> Emre D.</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Santral Performance List -->
+            <div class="card">
+                <div class="card-header">
+                    <h3>Santral Performanslari</h3>
+                    <div class="card-actions">
+                        <div class="topbar-search small">
+                            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="6" cy="6" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M10 10l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                            <input type="text" placeholder="Santral ara...">
+                        </div>
+                    </div>
+                </div>
+                <div class="card-body no-padding">
+                    <div class="table-container">
+                        <table class="data-table full">
+                            <thead>
+                                <tr>
+                                    <th>Santral</th>
+                                    <th>Konum</th>
+                                    <th>Kapasite</th>
+                                    <th>Gunluk Uretim</th>
+                                    <th>PR</th>
+                                    <th>Durum</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="cell-with-icon">
+                                            <div class="cell-icon green"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="7" cy="7" r="2" fill="currentColor"/></svg></div>
+                                            <div class="cell-main">Konya GES-1</div>
+                                        </div>
+                                    </td>
+                                    <td>Konya, Selcuklu</td>
+                                    <td>5.2 MWp</td>
+                                    <td>
+                                        <div class="cell-main">245 kWh</div>
+                                        <div class="mini-bar"><div class="mini-bar-fill" style="width:85%;background:#10B981"></div></div>
+                                    </td>
+                                    <td><span class="pr-value good">89.2%</span></td>
+                                    <td><span class="status-dot-inline green"></span> Aktif</td>
+                                    <td><button class="btn-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="cell-with-icon">
+                                            <div class="cell-icon green"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="7" cy="7" r="2" fill="currentColor"/></svg></div>
+                                            <div class="cell-main">Ankara GES-2</div>
+                                        </div>
+                                    </td>
+                                    <td>Ankara, Polatli</td>
+                                    <td>3.8 MWp</td>
+                                    <td>
+                                        <div class="cell-main">189 kWh</div>
+                                        <div class="mini-bar"><div class="mini-bar-fill" style="width:72%;background:#10B981"></div></div>
+                                    </td>
+                                    <td><span class="pr-value good">86.7%</span></td>
+                                    <td><span class="status-dot-inline orange"></span> Uyari</td>
+                                    <td><button class="btn-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="cell-with-icon">
+                                            <div class="cell-icon red"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="7" cy="7" r="2" fill="currentColor"/></svg></div>
+                                            <div class="cell-main">Antalya GES-3</div>
+                                        </div>
+                                    </td>
+                                    <td>Antalya, Manavgat</td>
+                                    <td>7.1 MWp</td>
+                                    <td>
+                                        <div class="cell-main">0 kWh</div>
+                                        <div class="mini-bar"><div class="mini-bar-fill" style="width:0%;background:#EF4444"></div></div>
+                                    </td>
+                                    <td><span class="pr-value bad">0%</span></td>
+                                    <td><span class="status-dot-inline red"></span> Ariza</td>
+                                    <td><button class="btn-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="cell-with-icon">
+                                            <div class="cell-icon green"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="7" cy="7" r="2" fill="currentColor"/></svg></div>
+                                            <div class="cell-main">Izmir GES-1</div>
+                                        </div>
+                                    </td>
+                                    <td>Izmir, Torbali</td>
+                                    <td>4.5 MWp</td>
+                                    <td>
+                                        <div class="cell-main">198 kWh</div>
+                                        <div class="mini-bar"><div class="mini-bar-fill" style="width:68%;background:#F59E0B"></div></div>
+                                    </td>
+                                    <td><span class="pr-value warning">78.4%</span></td>
+                                    <td><span class="status-dot-inline green"></span> Aktif</td>
+                                    <td><button class="btn-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="cell-with-icon">
+                                            <div class="cell-icon green"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="7" cy="7" r="2" fill="currentColor"/></svg></div>
+                                            <div class="cell-main">Bursa GES-2</div>
+                                        </div>
+                                    </td>
+                                    <td>Bursa, Nilufer</td>
+                                    <td>2.9 MWp</td>
+                                    <td>
+                                        <div class="cell-main">142 kWh</div>
+                                        <div class="mini-bar"><div class="mini-bar-fill" style="width:80%;background:#10B981"></div></div>
+                                    </td>
+                                    <td><span class="pr-value good">88.1%</span></td>
+                                    <td><span class="status-dot-inline orange"></span> Uyari</td>
+                                    <td><button class="btn-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
