@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GES - Güneş Enerji Santral Yönetim Platformu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-content">
+            <a href="#" class="logo">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="20" r="18" fill="#F59E0B"/>
+                    <circle cx="20" cy="20" r="8" fill="#FCD34D"/>
+                    <line x1="20" y1="0" x2="20" y2="8" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="20" y1="32" x2="20" y2="40" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="0" y1="20" x2="8" y2="20" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="32" y1="20" x2="40" y2="20" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="5.86" y1="5.86" x2="11.52" y2="11.52" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="28.48" y1="28.48" x2="34.14" y2="34.14" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="5.86" y1="34.14" x2="11.52" y2="28.48" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="28.48" y1="11.52" x2="34.14" y2="5.86" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+                <span>GES Platform</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#oem" class="nav-link">İşletme & Bakım</a>
+                <a href="#epc" class="nav-link">Kurulum & İnşaat</a>
+                <a href="#platform" class="nav-link">Platform</a>
+                <a href="#scada" class="nav-link">SCADA</a>
+                <a href="#mobile" class="nav-link">Mobil Uygulama</a>
+                <a href="#contact" class="nav-link">İletişim</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-ghost">Giriş Yap</a>
+                <a href="#" class="btn btn-primary">Ücretsiz Dene</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menü">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="solar-panels-bg"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="4" fill="#F59E0B"/></svg>
+                Güneş Enerjisi Yönetiminde Yeni Nesil
+            </div>
+            <h1 class="hero-title">
+                Güneş Enerji Santrallerinizi
+                <span class="gradient-text">Tek Platformdan</span>
+                Yönetin
+            </h1>
+            <p class="hero-subtitle">
+                İşletme & bakım, kurulum projeleri ve saha operasyonlarınızı dijitalleştirin.
+                Verimlilik artışı ve maliyet tasarrufu sağlayın.
+            </p>
+            <div class="hero-actions">
+                <a href="#" class="btn btn-primary btn-lg">
+                    <span>Ücretsiz Başlayın</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M7 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a href="#" class="btn btn-outline btn-lg">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><polygon points="8,5 16,10 8,15" fill="currentColor"/></svg>
+                    <span>Demo İzle</span>
+                </a>
+            </div>
+            <div class="hero-stats-mini">
+                <div class="hero-stat-mini">
+                    <div class="avatar-group">
+                        <div class="avatar" style="background: #3B82F6;">A</div>
+                        <div class="avatar" style="background: #10B981;">B</div>
+                        <div class="avatar" style="background: #F59E0B;">C</div>
+                        <div class="avatar" style="background: #EF4444;">D</div>
+                    </div>
+                    <span>50+ şirket tarafından güveniliyor</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="dashboard-preview">
+                <div class="preview-header">
+                    <div class="preview-dots">
+                        <span style="background:#EF4444"></span>
+                        <span style="background:#F59E0B"></span>
+                        <span style="background:#10B981"></span>
+                    </div>
+                    <span class="preview-title">GES Dashboard</span>
+                </div>
+                <div class="preview-body">
+                    <div class="preview-sidebar">
+                        <div class="sidebar-item active">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="1" y="1" width="6" height="6" rx="1" fill="currentColor"/><rect x="9" y="1" width="6" height="6" rx="1" fill="currentColor" opacity="0.5"/><rect x="1" y="9" width="6" height="6" rx="1" fill="currentColor" opacity="0.5"/><rect x="9" y="9" width="6" height="6" rx="1" fill="currentColor" opacity="0.3"/></svg>
+                            Dashboard
+                        </div>
+                        <div class="sidebar-item">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 4h12M2 8h12M2 12h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                            Arızalar
+                        </div>
+                        <div class="sidebar-item">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M2 6h12" stroke="currentColor" stroke-width="1.5"/></svg>
+                            Bakım
+                        </div>
+                        <div class="sidebar-item">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 12l4-4 3 3 5-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Analiz
+                        </div>
+                    </div>
+                    <div class="preview-main">
+                        <div class="preview-cards">
+                            <div class="p-card green">
+                                <div class="p-card-label">Toplam Üretim</div>
+                                <div class="p-card-value">1,245 <small>MWh</small></div>
+                                <div class="p-card-trend up">+12.5%</div>
+                            </div>
+                            <div class="p-card orange">
+                                <div class="p-card-label">Aktif Arıza</div>
+                                <div class="p-card-value">3</div>
+                                <div class="p-card-trend down">-25%</div>
+                            </div>
+                            <div class="p-card blue">
+                                <div class="p-card-label">PR Oranı</div>
+                                <div class="p-card-value">87.3<small>%</small></div>
+                                <div class="p-card-trend up">+2.1%</div>
+                            </div>
+                        </div>
+                        <div class="preview-chart">
+                            <div class="chart-header">
+                                <span>Günlük Üretim</span>
+                                <span class="chart-legend">kWh</span>
+                            </div>
+                            <div class="chart-bars">
+                                <div class="chart-bar" style="--height: 60%"><span>Pzt</span></div>
+                                <div class="chart-bar" style="--height: 80%"><span>Sal</span></div>
+                                <div class="chart-bar" style="--height: 45%"><span>Çar</span></div>
+                                <div class="chart-bar" style="--height: 90%"><span>Per</span></div>
+                                <div class="chart-bar" style="--height: 70%"><span>Cum</span></div>
+                                <div class="chart-bar" style="--height: 55%"><span>Cmt</span></div>
+                                <div class="chart-bar" style="--height: 85%"><span>Paz</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- O&M Section -->
+    <section class="section section-oem" id="oem">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">İşletme & Bakım (O&M)</div>
+                <h2 class="section-title">Güneş Enerjisi Santrallerinizin<br><span class="gradient-text">Operasyonlarını Yönetin</span></h2>
+                <p class="section-subtitle">
+                    Arıza takibi, periyodik bakım ve performans analizi ile verimliliği maksimize edin.
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon orange">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Arıza Yönetimi</h3>
+                    <p>Fotoğraflı arıza kaydı, önceliklendirme ve çözüm takibi</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon blue">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"/><path d="M16 2v4M8 2v4M3 10h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Bakım Planlama</h3>
+                    <p>Periyodik bakım takvimi ve otomatik hatırlatmalar</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon green">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Vardiya Takibi</h3>
+                    <p>Saha personeli vardiya devir ve kontrol listesi</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon purple">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 20l4-4 3 3 4-4 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 16V4H9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Performans Analizi</h3>
+                    <p>Üretim verileri ve karşılaştırmalı analizler</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon red">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20 7H4a2 2 0 00-2 2v10a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z" stroke="currentColor" stroke-width="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Stok Kontrolü</h3>
+                    <p>Yedek parça envanter ve tedarik yönetimi</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-icon teal">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Saha Haritası</h3>
+                    <p>Google Maps entegrasyonu ile konum takibi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EPC Section -->
+    <section class="section section-epc" id="epc">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Kurulum & İnşaat</div>
+                <h2 class="section-title">EPC Proje Yönetimi<br><span class="gradient-text">Baştan Sona</span></h2>
+                <p class="section-subtitle">
+                    Solar santral kurulum projelerinizi baştan sona yönetin. Günlük raporlar, malzeme takibi ve ekip koordinasyonu ile projelerinizi zamanında tamamlayın.
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon blue">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2" stroke="currentColor" stroke-width="2"/><rect x="9" y="3" width="6" height="4" rx="1" stroke="currentColor" stroke-width="2"/><path d="M9 14l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Proje Takibi</h3>
+                    <p>İlerleme yüzdesi, milestone ve timeline görünümü</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon green">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6z" stroke="currentColor" stroke-width="2"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Günlük Raporlar</h3>
+                    <p>Saha raporları, fotoğraflar ve onay süreçleri</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon orange">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" stroke="currentColor" stroke-width="2"/><path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Malzeme Yönetimi</h3>
+                    <p>BOM takibi, sevkiyat ve montaj durumu</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon purple">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="2"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Ekip Koordinasyonu</h3>
+                    <p>Rol bazlı erişim ve görev atamaları</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon red">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Harcama Takibi</h3>
+                    <p>Bütçe kontrolü ve maliyet analizi</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-icon teal">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 016.5 17H20" stroke="currentColor" stroke-width="2"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Döküman Yönetimi</h3>
+                    <p>Proje dökümanları ve versiyon kontrolü</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Section -->
+    <section class="section section-platform" id="platform">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Platform</div>
+                <h2 class="section-title">Güçlü, Kullanımı<br><span class="gradient-text">Kolay Platform</span></h2>
+                <p class="section-subtitle">
+                    Tüm özellikler tek bir platformda. Masaüstü ve mobilde aynı deneyim.
+                </p>
+            </div>
+            <div class="platform-grid">
+                <div class="platform-card" data-aos="fade-up">
+                    <div class="platform-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect x="2" y="4" width="28" height="20" rx="3" stroke="currentColor" stroke-width="2"/>
+                            <path d="M10 28h12M16 24v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="11" cy="13" r="2" fill="#F59E0B"/>
+                            <circle cx="16" cy="11" r="2" fill="#10B981"/>
+                            <circle cx="21" cy="14" r="2" fill="#3B82F6"/>
+                            <path d="M7 17l4-4 5 3 4-5 5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Dashboard & Analitik</h3>
+                    <p>Tüm verilerinizi tek ekranda görün. Özelleştirilebilir widgetlar ve gerçek zamanlı güncelleme.</p>
+                </div>
+                <div class="platform-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="platform-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M26 21.5c0 1.38-1.12 2.5-2.5 2.5h-15L4 28V8c0-1.38 1.12-2.5 2.5-2.5h17C24.88 5.5 26 6.62 26 8v13.5z" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="15" cy="14" r="4" stroke="#F59E0B" stroke-width="2"/>
+                            <path d="M15 12v2l1.5 1.5" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Akıllı Bildirimler</h3>
+                    <p>Kritik olaylarda anlık push bildirim. WhatsApp, e-posta ve mobil entegrasyonu.</p>
+                </div>
+                <div class="platform-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="platform-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect x="4" y="4" width="24" height="24" rx="3" stroke="currentColor" stroke-width="2"/>
+                            <path d="M4 12h24" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 12v16" stroke="currentColor" stroke-width="2"/>
+                            <rect x="15" y="16" width="10" height="2" rx="1" fill="#10B981"/>
+                            <rect x="15" y="21" width="7" height="2" rx="1" fill="#3B82F6"/>
+                        </svg>
+                    </div>
+                    <h3>Raporlama & Export</h3>
+                    <p>PDF ve Excel formatında profesyonel raporlar. Özelleştirilebilir şablonlar.</p>
+                </div>
+                <div class="platform-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="platform-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <circle cx="10" cy="16" r="4" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="22" cy="10" r="4" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="22" cy="22" r="4" stroke="currentColor" stroke-width="2"/>
+                            <path d="M13.5 14.5l5-3M13.5 17.5l5 3" stroke="#F59E0B" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Entegrasyonlar</h3>
+                    <p>SCADA sistemleri, Google Maps ve dış veri kaynakları ile entegrasyon.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section section-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card" data-aos="zoom-in">
+                    <div class="stat-value" data-target="500">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Aktif Santral</div>
+                </div>
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="stat-value" data-target="99.9">0</div>
+                    <div class="stat-suffix">%</div>
+                    <div class="stat-label">Uptime</div>
+                </div>
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stat-value" data-target="10">0</div>
+                    <div class="stat-suffix">K+</div>
+                    <div class="stat-label">Çözülen Arıza</div>
+                </div>
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="stat-value" data-target="50">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Şirket</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Raporlama Section -->
+    <section class="section" id="raporlama">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Raporlama</div>
+                <h2 class="section-title">Profesyonel &<br><span class="gradient-text">Otomatik Raporlama</span></h2>
+                <p class="section-subtitle">
+                    Üretim, arıza, bakım ve performans raporlarını tek tıkla oluşturun. PDF ve Excel formatında indirin, otomatik e-posta ile paylaşın.
+                </p>
+            </div>
+            <div class="report-preview-card">
+                <div class="report-preview-header">
+                    <span>Rapor Oluştur</span>
+                    <div class="report-btn-group">
+                        <button class="report-btn-sm outline">Gönder</button>
+                        <button class="report-btn-sm primary">İndir</button>
+                    </div>
+                </div>
+                <div class="report-preview-body">
+                    <div class="report-preview-item">
+                        <div class="report-file-icon">PDF</div>
+                        <div class="report-file-info">
+                            <div class="report-file-name">Aylık Üretim Raporu</div>
+                            <div class="report-file-type">PDF - Otomatik oluşturuldu</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top:60px;">
+                <h3 style="text-align:center;font-size:1.5rem;font-weight:700;color:var(--gray-900);margin-bottom:8px;">Çeşitli Rapor Tipleri</h3>
+                <p style="text-align:center;color:var(--gray-500);margin-bottom:40px;">İhtiyacınıza uygun rapor tipini seçin ve hemen oluşturun</p>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon green">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 20l4-4 3 3 4-4 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 16V4H9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <h3>Üretim Raporları</h3>
+                        <p>Günlük, haftalık, aylık ve yıllık üretim verileri</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon blue">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M2 12l4-4 3 3 4-4 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18" cy="6" r="3" stroke="currentColor" stroke-width="2"/></svg>
+                        </div>
+                        <h3>Performans Raporları</h3>
+                        <p>PR, verimlilik ve karşılaştırmalı analizler</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon orange">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <h3>Arıza Raporları</h3>
+                        <p>Arıza dağılımı, çözüm süreleri ve trendler</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon purple">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"/><path d="M16 2v4M8 2v4M3 10h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
+                        <h3>Bakım Raporları</h3>
+                        <p>Bakım geçmişi ve planlanan işlemler</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon teal">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2" stroke="currentColor" stroke-width="2"/><rect x="9" y="3" width="6" height="4" rx="1" stroke="currentColor" stroke-width="2"/></svg>
+                        </div>
+                        <h3>Proje Raporları</h3>
+                        <p>EPC proje ilerleme ve maliyet raporları</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon red">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="5" y="5" width="14" height="14" rx="2" stroke="currentColor" stroke-width="2"/></svg>
+                        </div>
+                        <h3>Özel Raporlar</h3>
+                        <p>Tarih aralığı ve içerik özelleştirmeli raporlar</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top:60px;">
+                <h3 style="text-align:center;font-size:1.5rem;font-weight:700;color:var(--gray-900);margin-bottom:8px;">Raporlama Özellikleri</h3>
+                <p style="text-align:center;color:var(--gray-500);margin-bottom:40px;">Profesyonel raporlar için ihtiyacınız olan tüm araçlar</p>
+                <div class="report-features-grid">
+                    <div class="report-feature-card">
+                        <div class="report-feature-icon" style="background:var(--red-bg);color:var(--red);">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6z" stroke="currentColor" stroke-width="2"/><path d="M14 2v6h6" stroke="currentColor" stroke-width="2"/></svg>
+                        </div>
+                        <div>
+                            <h3>PDF & Excel</h3>
+                            <p>Raporlarınızı PDF veya Excel formatında indirin, paylaşın veya arşivleyin.</p>
+                        </div>
+                    </div>
+                    <div class="report-feature-card">
+                        <div class="report-feature-icon" style="background:var(--blue-bg);color:var(--blue);">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2"/><path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="2"/></svg>
+                        </div>
+                        <div>
+                            <h3>Otomatik E-posta</h3>
+                            <p>Haftalık veya aylık raporları otomatik olarak e-posta ile gönderin.</p>
+                        </div>
+                    </div>
+                    <div class="report-feature-card">
+                        <div class="report-feature-icon" style="background:var(--green-bg);color:var(--green);">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
+                        <div>
+                            <h3>Zamanlanmış Raporlar</h3>
+                            <p>Belirli tarihlerde otomatik rapor oluşturma ve gönderme.</p>
+                        </div>
+                    </div>
+                    <div class="report-feature-card">
+                        <div class="report-feature-icon" style="background:var(--purple-bg);color:var(--purple);">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"/><path d="M3 9h18M9 3v18" stroke="currentColor" stroke-width="2"/></svg>
+                        </div>
+                        <div>
+                            <h3>Özel Şablonlar</h3>
+                            <p>Kurumsal kimliğinize uygun rapor şablonları oluşturun.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Entegrasyonlar Section -->
+    <section class="section" id="entegrasyonlar" style="background:var(--gray-50);">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Entegrasyonlar</div>
+                <h2 class="section-title">Kullandığınız Araçlarla<br><span class="gradient-text">Uyumlu Çalışır</span></h2>
+                <p class="section-subtitle">
+                    Mevcut sistemlerinize sorunsuz entegrasyon sağlarız.
+                </p>
+            </div>
+            <div class="integrations-grid">
+                <div class="integration-card">
+                    <div class="integration-icon" style="background:#FEF3C7;color:#F59E0B;">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M4 21l5-14 5 14M6 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 7v14M14 11l4-4 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Firebase</h3>
+                    <p>Gerçek zamanlı veri senkronizasyonu ve güvenli depolama</p>
+                </div>
+                <div class="integration-card">
+                    <div class="integration-icon" style="background:#DBEAFE;color:#3B82F6;">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4C10.13 4 7 7.13 7 11c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" stroke="currentColor" stroke-width="2"/><circle cx="14" cy="11" r="2.5" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Google Maps</h3>
+                    <p>Saha konumları ve rota optimizasyonu</p>
+                </div>
+                <div class="integration-card">
+                    <div class="integration-icon" style="background:#EDE9FE;color:#7C3AED;">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 3v22M19 7H11.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Stripe</h3>
+                    <p>Güvenli ödeme işlemleri ve abonelik yönetimi</p>
+                </div>
+                <div class="integration-card">
+                    <div class="integration-icon" style="background:#DCFCE7;color:#16A34A;">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M22 19.5c0 1.38-1.12 2.5-2.5 2.5h-13L3 25V8c0-1.38 1.12-2.5 2.5-2.5h14.5c1.38 0 2.5 1.12 2.5 2.5v11.5z" stroke="currentColor" stroke-width="2"/><path d="M9 12h10M9 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Anlık bildirimler ve müşteri iletişimi</p>
+                </div>
+                <div class="integration-card">
+                    <div class="integration-icon" style="background:#FEE2E2;color:#DC2626;">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M16 3H8a2 2 0 00-2 2v18a2 2 0 002 2h12a2 2 0 002-2V9l-6-6z" stroke="currentColor" stroke-width="2"/><path d="M16 3v6h6" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Excel/PDF</h3>
+                    <p>Veri dışa aktarma ve raporlama</p>
+                </div>
+                <div class="integration-card">
+                    <div class="integration-icon" style="background:var(--gray-100);color:var(--gray-700);">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="4" width="20" height="20" rx="3" stroke="currentColor" stroke-width="2"/><rect x="8" y="8" width="5" height="5" fill="currentColor"/><rect x="15" y="8" width="5" height="5" fill="currentColor"/><rect x="8" y="15" width="5" height="5" fill="currentColor"/><rect x="16" y="16" width="3" height="3" fill="currentColor"/></svg>
+                    </div>
+                    <h3>QR Kod</h3>
+                    <p>Hızlı varlık erişimi ve envanter yönetimi</p>
+                </div>
+                <div class="integration-card">
+                    <div class="integration-icon" style="background:#E0F2FE;color:#0284C7;">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M6 14h16M14 6v16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="4" y="4" width="20" height="20" rx="4" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>API Erişimi</h3>
+                    <p>Özel entegrasyonlar için geliştirici API'si</p>
+                </div>
+                <div class="integration-card">
+                    <div class="integration-icon" style="background:#ECFDF5;color:#059669;">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="6" width="20" height="18" rx="2" stroke="currentColor" stroke-width="2"/><path d="M18 4v4M10 4v4M4 12h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Google Calendar</h3>
+                    <p>Bakım planları ve görevler için takvim entegrasyonu</p>
+                </div>
+            </div>
+
+            <div class="why-box">
+                <h3>Neden Entegrasyon Önemlidir?</h3>
+                <p>Mevcut sistemlerinizle entegrasyon sağlayarak veri bütünlüğünü korur, çift girişleri önler ve operasyonel verimliliği artırırız.</p>
+                <ul class="why-checklist">
+                    <li>
+                        <span class="why-check"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7l2.5 2.5L11 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                        Mevcut sistemlerinizle sorunsuz entegrasyon
+                    </li>
+                    <li>
+                        <span class="why-check"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7l2.5 2.5L11 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                        Veri senkronizasyonu ile çift giriş engellenir
+                    </li>
+                    <li>
+                        <span class="why-check"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7l2.5 2.5L11 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                        Otomatik süreçlerle zaman tasarrufu
+                    </li>
+                    <li>
+                        <span class="why-check"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7l2.5 2.5L11 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                        Tek bir panele toplanmış tüm operasyonlar
+                    </li>
+                </ul>
+            </div>
+
+            <div class="custom-integration-cta">
+                <h3>Özel Entegrasyon mu Gerekiyor?</h3>
+                <p>Mevcut sistemleriniz için özel entegrasyon çözümleri sunuyoruz. Uzman ekibimiz ihtiyaçlarınıza uygun çözümler geliştirir.</p>
+                <a href="#contact" class="btn btn-primary">İletişim Kur</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCADA Section -->
+    <section class="scada-hero" id="scada">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">SCADA &bull; Gerçek Zamanlı İzleme</div>
+                <h2 class="section-title">SolarVeyo SCADA ile<br><span class="gradient-text">Portföyünüzü Canlı İzleyin</span></h2>
+                <p class="section-subtitle">
+                    İnverter, dizi, sayaç ve sensör verilerini tek ekranda toplayın; sapmaları anında yakalayın, bakım ekiplerini harekete geçirin.
+                </p>
+                <div class="subpage-hero-actions" style="margin-top:32px;">
+                    <a href="#contact" class="btn btn-primary btn-lg">Demo Talep Et</a>
+                    <a href="#" class="btn btn-ghost-white btn-lg">Web sitesinde gör</a>
+                </div>
+            </div>
+            <div class="scada-features-grid" style="margin-top:60px;">
+                <div class="scada-feature-card">
+                    <div class="scada-feature-icon" style="background:rgba(245,158,11,0.2);color:#FCD34D;">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="10" r="3" fill="currentColor"/></svg>
+                    </div>
+                    <h4>Gerçek Zamanlı Telemetri</h4>
+                    <p>Modbus/TCP, MQTT, REST</p>
+                </div>
+                <div class="scada-feature-card">
+                    <div class="scada-feature-icon" style="background:rgba(59,130,246,0.2);color:#93C5FD;">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M2 14l4-4 3 3 4-4 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h4>Analitik & Alarmlar</h4>
+                    <p>Eşik, trend ve sapma takibi</p>
+                </div>
+                <div class="scada-feature-card">
+                    <div class="scada-feature-icon" style="background:rgba(239,68,68,0.2);color:#FCA5A5;">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 3l7 12H3l7-12z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 8v3M10 13h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h4>Kesinti & Arıza Uyarıları</h4>
+                    <p>SMS/Email/WhatsApp entegrasyonları</p>
+                </div>
+                <div class="scada-feature-card">
+                    <div class="scada-feature-icon" style="background:rgba(16,185,129,0.2);color:#6EE7B7;">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 15V5a2 2 0 012-2h10a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2z" stroke="currentColor" stroke-width="2"/><path d="M7 10l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h4>Bulut + On-Prem</h4>
+                    <p>Hibrit kurulum, veri güvenliği</p>
+                </div>
+                <div class="scada-feature-card">
+                    <div class="scada-feature-icon" style="background:rgba(139,92,246,0.2);color:#C4B5FD;">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="3" y="7" width="14" height="8" rx="2" stroke="currentColor" stroke-width="2"/><path d="M7 7V5a3 3 0 016 0v2" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h4>Cihaz Esnekliği</h4>
+                    <p>SUNGROW, Huawei, SMA ve daha fazlası</p>
+                </div>
+                <div class="scada-feature-card">
+                    <div class="scada-feature-icon" style="background:rgba(20,184,166,0.2);color:#5EEAD4;">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2a8 8 0 108 8 8 8 0 00-8-8z" stroke="currentColor" stroke-width="2"/><path d="M10 6v4l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h4>Güvenlik</h4>
+                    <p>RBAC, şirket izolasyonu, KVKK uyumu</p>
+                </div>
+                <div class="scada-feature-card">
+                    <div class="scada-feature-icon" style="background:rgba(245,158,11,0.2);color:#FCD34D;">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M17 10a7 7 0 11-14 0 7 7 0 0114 0z" stroke="currentColor" stroke-width="2"/><path d="M10 6v4l2 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h4>Yüksek Uptime</h4>
+                    <p>Otomatik yeniden bağlanma, tamponlama</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Section -->
+    <section class="section section-mobile" id="mobile">
+        <div class="container mobile-layout">
+            <div class="mobile-content">
+                <div class="section-badge">Mobil Uygulama</div>
+                <h2 class="section-title">Sahada Her Zaman<br><span class="gradient-text">Yanınızda</span></h2>
+                <p class="section-subtitle" style="text-align:left;">
+                    iOS ve Android için native uygulama. İnternet bağlantısı olmadan da çalışın, verileriniz otomatik senkronize edilsin.
+                </p>
+                <ul class="mobile-features">
+                    <li>
+                        <div class="check-icon">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <span>Fotoğraflı arıza bildirimi</span>
+                    </li>
+                    <li>
+                        <div class="check-icon">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <span>Offline çalışma modu</span>
+                    </li>
+                    <li>
+                        <div class="check-icon">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <span>Push bildirimler</span>
+                    </li>
+                    <li>
+                        <div class="check-icon">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <span>QR kod ile hızlı erişim</span>
+                    </li>
+                    <li>
+                        <div class="check-icon">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <span>GPS konum takibi</span>
+                    </li>
+                </ul>
+                <div class="store-buttons">
+                    <a href="#" class="store-btn">
+                        <svg width="20" height="24" viewBox="0 0 20 24" fill="none">
+                            <path d="M16.5 12.5c-.03-3.2 2.6-4.74 2.72-4.82-1.48-2.16-3.78-2.46-4.6-2.5-1.96-.2-3.82 1.15-4.82 1.15-.99 0-2.53-1.12-4.16-1.1-2.14.03-4.12 1.25-5.22 3.17-2.23 3.86-.57 9.59 1.6 12.72 1.06 1.53 2.32 3.26 3.98 3.2 1.6-.06 2.2-1.03 4.13-1.03 1.93 0 2.47 1.03 4.16.99 1.72-.03 2.8-1.56 3.85-3.1 1.21-1.78 1.71-3.5 1.74-3.6-.04-.01-3.34-1.28-3.38-5.08z" fill="currentColor"/>
+                            <path d="M13.5 3.5c.88-1.07 1.47-2.55 1.31-4.03-1.27.05-2.8.84-3.71 1.91-.81.94-1.52 2.44-1.33 3.88 1.41.11 2.85-.72 3.73-1.76z" fill="currentColor"/>
+                        </svg>
+                        <div>
+                            <small>App Store'dan</small>
+                            <strong>İndirin</strong>
+                        </div>
+                    </a>
+                    <a href="#" class="store-btn">
+                        <svg width="20" height="22" viewBox="0 0 20 22" fill="none">
+                            <path d="M1 1.5l10.5 9.5L1 20.5V1.5z" fill="currentColor"/>
+                            <path d="M14.5 8L1 1.5l10.5 9.5L14.5 8z" fill="currentColor" opacity="0.8"/>
+                            <path d="M14.5 14L11.5 11l-10.5 9.5L14.5 14z" fill="currentColor" opacity="0.6"/>
+                            <path d="M18 10l-3.5-2L11.5 11l3 3 3.5-2c.67-.38.67-1.62 0-2z" fill="currentColor" opacity="0.9"/>
+                        </svg>
+                        <div>
+                            <small>Google Play'den</small>
+                            <strong>İndirin</strong>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="mobile-visual">
+                <div class="phone-mockup">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="phone-header">
+                            <span class="phone-title">GES Mobile</span>
+                            <div class="phone-status">
+                                <span class="status-dot green-dot"></span>
+                                Online
+                            </div>
+                        </div>
+                        <div class="phone-cards">
+                            <div class="phone-card">
+                                <div class="phone-card-icon" style="background:#FEF3C7;color:#F59E0B;">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg>
+                                </div>
+                                <div>
+                                    <div class="phone-card-title">Santral A</div>
+                                    <div class="phone-card-sub">Üretim: 245 kWh</div>
+                                </div>
+                                <span class="phone-card-badge green-badge">Aktif</span>
+                            </div>
+                            <div class="phone-card">
+                                <div class="phone-card-icon" style="background:#DBEAFE;color:#3B82F6;">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg>
+                                </div>
+                                <div>
+                                    <div class="phone-card-title">Santral B</div>
+                                    <div class="phone-card-sub">Üretim: 189 kWh</div>
+                                </div>
+                                <span class="phone-card-badge green-badge">Aktif</span>
+                            </div>
+                            <div class="phone-card">
+                                <div class="phone-card-icon" style="background:#FEE2E2;color:#EF4444;">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3l5.5 9.5H2.5L8 3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 7v2M8 11h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                                </div>
+                                <div>
+                                    <div class="phone-card-title">Santral C</div>
+                                    <div class="phone-card-sub">İnverter arızası</div>
+                                </div>
+                                <span class="phone-card-badge red-badge">Arıza</span>
+                            </div>
+                        </div>
+                        <div class="phone-nav">
+                            <div class="phone-nav-item active">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="1" y="1" width="6" height="6" rx="1" fill="currentColor"/><rect x="11" y="1" width="6" height="6" rx="1" fill="currentColor" opacity="0.5"/><rect x="1" y="11" width="6" height="6" rx="1" fill="currentColor" opacity="0.5"/><rect x="11" y="11" width="6" height="6" rx="1" fill="currentColor" opacity="0.3"/></svg>
+                            </div>
+                            <div class="phone-nav-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M13 2L3 12h8l-1 6 10-10h-8l1-6z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </div>
+                            <div class="phone-nav-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M9 6v3l2 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                            </div>
+                            <div class="phone-nav-item">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="5" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M3 17v-1a6 6 0 0112 0v1" stroke="currentColor" stroke-width="1.5"/></svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section section-cta" id="contact">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-bg-pattern"></div>
+                <h2>Hemen Başlayın</h2>
+                <p>14 gün ücretsiz deneme. Kredi kartı gerekmez.</p>
+                <div class="cta-actions">
+                    <a href="#" class="btn btn-white btn-lg">
+                        Ücretsiz Dene
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M7 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                    <a href="#" class="btn btn-ghost-white btn-lg">Demo Talep Et</a>
+                </div>
+                <div class="cta-features">
+                    <span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        14 gün ücretsiz
+                    </span>
+                    <span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        Kolay kurulum
+                    </span>
+                    <span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        7/24 destek
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="#F59E0B"/>
+                            <circle cx="20" cy="20" r="8" fill="#FCD34D"/>
+                        </svg>
+                        <span>GES Platform</span>
+                    </a>
+                    <p>Güneş enerji santralleriniz için profesyonel yönetim platformu.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Ürün</h4>
+                    <a href="#oem">İşletme & Bakım</a>
+                    <a href="#epc">Kurulum & İnşaat</a>
+                    <a href="#platform">Platform</a>
+                    <a href="#mobile">Mobil Uygulama</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Şirket</h4>
+                    <a href="#">Hakkımızda</a>
+                    <a href="#">Kariyer</a>
+                    <a href="#">Blog</a>
+                    <a href="#">İletişim</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Destek</h4>
+                    <a href="#">Yardım Merkezi</a>
+                    <a href="#">API Dokümantasyon</a>
+                    <a href="#">Gizlilik Politikası</a>
+                    <a href="#">Kullanım Koşulları</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GES Platform. Tüm hakları saklıdır.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M18 5c-.7.3-1.4.5-2.2.6.8-.5 1.4-1.2 1.7-2.1-.7.4-1.5.7-2.4.9-.7-.8-1.7-1.2-2.8-1.2-2.1 0-3.8 1.7-3.8 3.8 0 .3 0 .6.1.9C5.4 7.7 3.1 6.2 1.5 4c-.3.6-.5 1.2-.5 1.9 0 1.3.7 2.5 1.7 3.2-.6 0-1.2-.2-1.7-.5v.1c0 1.8 1.3 3.4 3 3.7-.3.1-.7.1-1 .1-.2 0-.5 0-.7-.1.5 1.5 1.9 2.6 3.5 2.6-1.3 1-2.9 1.6-4.6 1.6H1c1.6 1 3.6 1.6 5.7 1.6 6.8 0 10.5-5.6 10.5-10.5v-.5c.7-.5 1.3-1.1 1.8-1.9z" fill="currentColor"/></svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4.5 3a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zM2 6h3v12H2V6zm5.5 0H10v1.6c.7-1 1.9-1.8 3.3-1.8 3 0 3.7 1.6 3.7 4.7V18h-3v-6.7c0-1.5-.5-2.3-1.7-2.3-1.3 0-2 .9-2 2.5V18H7.5V6z" fill="currentColor"/></svg>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M18.5 6.5s-.2-1.4-.8-2c-.7-.8-1.6-.8-2-.8C13 3.5 10 3.5 10 3.5s-3 0-5.7.2c-.4 0-1.3 0-2 .8-.6.6-.8 2-.8 2S1.3 8.1 1.3 9.7v1.6c0 1.6.2 3.2.2 3.2s.2 1.4.8 2c.7.8 1.7.7 2.2.8 1.6.2 6.5.2 6.5.2s3 0 5.7-.2c.4 0 1.3 0 2-.8.6-.6.8-2 .8-2s.2-1.6.2-3.2V9.7c0-1.6-.2-3.2-.2-3.2zM8 13V7l5.5 3L8 13z" fill="currentColor"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
